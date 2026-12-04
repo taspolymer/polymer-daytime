@@ -6,7 +6,7 @@ PAGES.setting = {
   render: function (main) {
     var tabs = [];
     if (can(['Admin'])) { tabs.push(['users', 'ผู้ใช้']); tabs.push(['defaults', 'ค่าเริ่มต้น']); }
-    if (can(['Admin', 'Engineer'])) tabs.push(['jobs', 'Job master']);
+        if (can(LEADER_UP)) tabs.push(['jobs', 'Job master']);
     if (!tabs.length) { main.innerHTML = '<p class="warn">ไม่มีสิทธิ์ใช้งานหน้านี้</p>'; return; }
     if (!tabs.some(function (t) { return t[0] === SET.tab; })) SET.tab = tabs[0][0];
     resetHandlers(main);
