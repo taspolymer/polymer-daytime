@@ -62,7 +62,8 @@ function can(list) { return !!ST.user && list.indexOf(ST.user['class']) >= 0; }
 function canRecord(dept) {
   return !!ST.user && (LEADER_UP.indexOf(ST.user['class']) >= 0 || ST.user.department === dept);
 }
-function canPage(k) { return k === 'setting' ? can(['Admin', 'Engineer']) : true; }
+// ----------------- จุดที่แก้ไขให้ Leader เข้าหน้า Setting ได้ -----------------
+function canPage(k) { return k === 'setting' ? can(LEADER_UP) : true; }
 function viewNote(dept) {
   return '<p class="note">โหมดดูอย่างเดียว: ลงข้อมูลได้เฉพาะแผน ' + esc(dept) + ' หรือระดับ Leader ขึ้นไป</p>';
 }
