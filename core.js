@@ -1,7 +1,7 @@
 var PAGES = {};
 var ST = { token: '', user: null, jobs: null, page: 'calendar' };
-var NAV = ['calendar', 'daytime', 'rawmat', 'rcy', 'report', 'setting'];
-var NAV_TITLES = { calendar: 'ปฏิทิน', daytime: 'Daytime Record', rawmat: 'Raw Mat Record', rcy: 'RCY Record', report: 'Report', setting: 'Setting' };
+var NAV = ['calendar', 'daytime', 'rawmat', 'rcy', 'report', 'weekly', 'setting'];
+var NAV_TITLES = { calendar: 'ปฏิทิน', daytime: 'Daytime Record', rawmat: 'Raw Mat Record', rcy: 'RCY Record', report: 'Report', weekly: 'Weekly Report', setting: 'Setting' };
 var TH_M = ['ม.ค.', 'ก.พ.', 'มี.ค.', 'เม.ย.', 'พ.ค.', 'มิ.ย.', 'ก.ค.', 'ส.ค.', 'ก.ย.', 'ต.ค.', 'พ.ย.', 'ธ.ค.'];
 var CLASSES = ['Operator', 'Leader', 'Engineer', 'Manager', 'Admin'];
 var DEPTS = ['Daytime', 'Raw Material', 'RCY'];
